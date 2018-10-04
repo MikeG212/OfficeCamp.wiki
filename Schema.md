@@ -15,6 +15,8 @@ column name     | data type | details
 `user_id`      | integer    | foreign key, not null, indexed, unique
 `name`      | string    | not null, unique
 
+---
+
 ## `projects`
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -24,6 +26,8 @@ column name     | data type | details
 `description`      | string    | not null, unique
 `lead_id`      | integer    | foreign key, not null, indexed, unique
 
+---
+
 ## `project_users`
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -31,7 +35,7 @@ column name     | data type | details
 `team_member_id `      | integer    | foreign key, not null, indexed
 `project_id `      | integer    | foreign key, not null, indexed
 
-
+---
 
 ## `teams`
 column name     | data type | details
@@ -41,12 +45,16 @@ column name     | data type | details
 `lead_id `      | integer    | foreign key, not null, indexed, unique
 `name`      | string    | not null, unique
 
+---
+
 ## `team_users`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `user_id `      | integer    | foreign key, not null, indexed
 `team_id `      | integer    | foreign key, not null, indexed
+
+---
 
 ## `events`
 column name     | data type | details
@@ -59,12 +67,16 @@ column name     | data type | details
 `location` | string    | not null
 `lead_id `      | integer    | foreign key, not null, indexed, unique
 
+---
+
 ## `user_events`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `user_id `      | integer    | foreign key, not null, indexed
 `event_id `      | integer    | foreign key, not null, indexed
+
+---
 
 ## `messages`
 column name     | data type | details
@@ -75,6 +87,8 @@ column name     | data type | details
 `project_id` | integer    | foreign key, not null
 `name`      | string    | not null
 `description`      | string    | not null, unique
+
+---
 
 ## `comments`
 column name     | data type | details
@@ -92,6 +106,7 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `owner_id `      | integer    | foreign key, not null, indexed
 `list_id `      | integer    | foreign key, not null, indexed
+
 ---
 
 ## `todo_list_subscribers`
@@ -101,12 +116,7 @@ column name     | data type | details
 `subscriber_id `      | integer    | foreign key, not null, indexed
 `list_id `      | integer    | foreign key, not null, indexed
 
-## `todo_list_subscribers`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`subscriber_id `      | integer    | foreign key, not null, indexed
-`list_id `      | integer    | foreign key, not null, indexed
+---
 
 ## `user_todos`
 column name     | data type | details
@@ -114,6 +124,8 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `user_id `      | integer    | foreign key, not null, indexed
 `list_id `      | integer    | foreign key, not null, indexed
+
+---
 
 ## `todo_lists`
 column name     | data type | details
