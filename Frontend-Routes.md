@@ -1,19 +1,46 @@
 * `Root`
   * `App`
     * `NavBar`
-    * (main component goes here)
+    * `Main`
     * `Footer`
 
-The following routes, defined in `App` will render components in between `NavBar` and `Footer`.
-
-* `/`
-   * `Splash`
-* `/login`
-   * `SessionForm`
-* `/signup`
-   * `SessionForm`
-* `users/:userId`
-   * `ProfileComponent`
+* `Main`
+   * `/`
+      * `Splash`
+   * `/login`
+      * `SessionForm`
+   * `/signup`
+      * `SessionForm`
+   * `users/:userId`
+      * `ProfileComponent`
+         * `TeamsComponent`
+         * `ProjectsComponent`
+   * `teams/:userId
+      * `TeamMemberIndex`
+         * `TeamMemberIndexItem`
+      * `MessageBoardComponent`
       * `ListsComponent`
-      * `TeamsComponent`
-      * `ProjectsComponent`
+      * `EventsComponent`
+    * `projects/:userId
+      * `ProjectMemberIndex`
+         * `ProjectMemberIndexItem`
+      * `MessageBoardComponent`
+      * `ListsComponent`
+      * `EventsComponent`
+    * `events/:userId
+      * `EventsIndex`
+         * `EventsIndexItem`
+            * `InviteesIndex`
+    * `events/new`
+      * `EventsForm`
+    * `events/:eventId/edit`
+      * `EventsForm`
+    * `events/:eventId`
+      * `EventsShow`
+    * `lists/:userId
+      * `ListsIndex`
+         * `ListIndexItem`
+            * `TasksIndexItem`
+    * `lists/:listId`
+      * `ListsShow`
+  
