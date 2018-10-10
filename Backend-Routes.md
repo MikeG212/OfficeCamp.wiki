@@ -26,8 +26,8 @@
 * `DELETE /api/tasks/:id` -deletes a task
 
 ## projects
-* `GET /api/projects/:userId/` - shows all of a user's projects
-* `GET /api/projects/:userId/:id` - shows one of a user's projects
+* `GET /api/projects/` - shows all of a user's projects
+* `GET /api/projects/:id` - shows one of a user's projects
 
 ## events
 * `POST /api/events` - create a new event
