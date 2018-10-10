@@ -85,13 +85,13 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`user_id `      | integer    | foreign key, not null, indexed
+`invitee_id `      | integer    | foreign key, not null, indexed
 `event_id `      | integer    | foreign key, not null, indexed
 
 * joins table for events and users
-* index on user_id
+* index on invitee_id
 * index on event_id
-* user_id references users
+* invitee_id references users
 * event_id references event
 ---
 
