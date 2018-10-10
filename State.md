@@ -24,7 +24,7 @@
 },
   errors: {
     login: ["Invalid credentials"],
-    : ["Missing a required field"],
+    emptyField: ["Missing a required field"],
   },
   session: { currentUserId: 6 }
 
