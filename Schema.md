@@ -43,11 +43,10 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`team_member_id `      | integer    | foreign key, not null, indexed, unique
 `lead_id `      | integer    | foreign key, not null, indexed, unique
 `name`      | string    | not null, unique
+`description`      | text    | not null
 
-* index on team_member_id, unique: true
 * index on lead_id, unique: true
 * team_member_id references users
 * lead_id references users
@@ -58,13 +57,13 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`user_id `      | integer    | foreign key, not null, indexed
+`team_member_id `      | integer    | foreign key, not null, indexed
 `team_id `      | integer    | foreign key, not null, indexed
 
 * joins table for teams and users
-* index on user_id, unique: true
+* index on team_member_id, unique: true
 * index on team_id
-* user_id references users
+* team_member_id references users
 * project_id references projects
 
 ---
