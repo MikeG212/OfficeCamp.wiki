@@ -4,26 +4,29 @@
 		users: {},
 		orgs: {},
                 projects: {},
-                project_users: {},
+                projectUsers: {},
                 teams: {},
-                team_users: {},
+                teamUsers: {},
                 events: {},
-                user_events: {},
+                userEvents: {},
                 messages: {},
                 comments: {},
                 tasks: {},
-                todo_list_subscribers: {},
-                user_todos: {},
-                todo_lists: {}
+                todoListSubscribers: {},
+                userTodos: {},
+                todoLists: {}
 	},
         users: {
                 id: 1,
-                email: 'michaelscott@dm.com',
-                org_id: 1
-        },
-        orgs: {
-                id: 1,
-                name: 'Dunder Mifflin, Scranton'
+                email: 'michaelscott@dm.com'
         }
+
+},
+  errors: {
+    login: ["Invalid credentials"],
+    : ["Missing a required field"],
+  },
+  session: { currentUserId: 6 }
+
 }
 ```
