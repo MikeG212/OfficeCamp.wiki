@@ -129,6 +129,7 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `owner_id `      | integer    | foreign key, not null, indexed
 `list_id `      | integer    | foreign key, not null, indexed
+`completed `      | boolean    | not null
 
 * index on owner_id
 * index on list_id
