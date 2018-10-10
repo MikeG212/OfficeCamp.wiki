@@ -7,24 +7,20 @@ column name     | data type | details
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
 
----
-
-## `orgs`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`name`      | string    | not null, unique
-
+* index on email, unique: true
+* index on session_token, unique: true
 ---
 
 ## `projects`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`org_id` | integer    | foreign key, not null
 `name`      | string    | not null, unique
-`description`      | string    | not null, unique
-`lead_id`      | integer    | foreign key, not null, indexed, unique
+`description`      | string    | not null
+`lead_id`      | integer    | foreign key, not null, indexed
+
+* index on lead_id
+* lead_id references users
 
 ---
 
@@ -34,6 +30,12 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `team_member_id `      | integer    | foreign key, not null, indexed
 `project_id `      | integer    | foreign key, not null, indexed
+
+* joins table for projects and users
+* index on team_member_id
+* index on project_id
+* team_member_id references users
+* project_id references projects
 
 ---
 
@@ -45,6 +47,11 @@ column name     | data type | details
 `lead_id `      | integer    | foreign key, not null, indexed, unique
 `name`      | string    | not null, unique
 
+* index on team_member_id, unique: true
+* index on lead_id, unique: true
+* team_member_id references users
+* lead_id references users
+
 ---
 
 ## `team_users`
@@ -53,6 +60,12 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `user_id `      | integer    | foreign key, not null, indexed
 `team_id `      | integer    | foreign key, not null, indexed
+
+* joins table for teams and users
+* index on user_id, unique: true
+* index on team_id
+* user_id references users
+* project_id references projects
 
 ---
 
@@ -76,17 +89,23 @@ column name     | data type | details
 `user_id `      | integer    | foreign key, not null, indexed
 `event_id `      | integer    | foreign key, not null, indexed
 
+* joins table for events and users
+* index on user_id
+* index on event_id
+* user_id references users
+* event_id references event
 ---
 
 ## `messages`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`user_id `      | integer    | foreign key, not null, indexed
-`org_id` | integer    | foreign key, not null
-`project_id` | integer    | foreign key, not null
+`author_id `      | integer    | foreign key, not null, indexed
 `name`      | string    | not null
 `description`      | string    | not null, unique
+
+* index on author_id
+* author_id references users
 
 ---
 
@@ -98,6 +117,11 @@ column name     | data type | details
 `message_id` | integer    | foreign key, not null, indexed
 `body`      | text    | not null
 
+* index on author_id
+* index on message_id
+* author_id references users
+* message_id references messages
+
 ---
 
 ## `tasks`
@@ -107,6 +131,22 @@ column name     | data type | details
 `owner_id `      | integer    | foreign key, not null, indexed
 `list_id `      | integer    | foreign key, not null, indexed
 
+* index on owner_id
+* index on list_id
+* owner_id references users
+* list_id references todo_lists
+
+---
+## `todo_lists`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`user_id `      | integer    | foreign key, not null, indexed
+`name`      | string    | not null
+`description`      | string    | not null, unique
+
+* index on user_id
+* user_id references users
 ---
 
 ## `todo_list_subscribers`
@@ -116,21 +156,25 @@ column name     | data type | details
 `subscriber_id `      | integer    | foreign key, not null, indexed
 `list_id `      | integer    | foreign key, not null, indexed
 
+* joins table for todo_lists and users
+* index on user_id
+* index on list_id
+* user_id references users
+* list_id references todo_lists
+
 ---
 
-## `user_todos`
+## `task_assignees`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `user_id `      | integer    | foreign key, not null, indexed
-`list_id `      | integer    | foreign key, not null, indexed
+`task_id `      | integer    | foreign key, not null, indexed
 
+* joins table for tasks and users
+* index on user_id
+* index on task_id
+* user_id references users
+* task_id references tasks
 ---
 
-## `todo_lists`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`user_id `      | integer    | foreign key, not null, indexed
-`name`      | string    | not null
-`description`      | string    | not null, unique
