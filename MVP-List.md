@@ -10,7 +10,7 @@ OfficeCamp, a BaseCamp close, is a project management application that allows us
 * Adequate styling
 * Smooth, bug-free navigation
 * Create and add appropriate seed data
-## 3. To Do Lists and Tasks (10/12, 2 days)
+## 3. To Do Lists and Tasks (CRUD) (10/12, 2 days)
 * Users can create To Do lists (Create, Read)
 * Users can be assigned to To Do lists
 * Users can add tasks to existing lists (Update)
