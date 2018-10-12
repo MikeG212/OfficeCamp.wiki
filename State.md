@@ -1,7 +1,7 @@
 ```js
 {
    "entities": {
-  		 "users": {
+      "users": {
         "1":{
             "user_id":"1",
             "first_name":"Michael",
@@ -33,7 +33,7 @@
         },
         "projects":{
           "1":{
-              "project_id":"1",
+             "project_id":"1",
               "description":"Develop new sales presentation",
               "lead_id": "1",
               "events": [
@@ -41,40 +41,40 @@
                 "2"
               ],
               "todo_lists":"9"
-          }
-        },
-        "teams":{
-          "1":{
+           }
+          },
+         "teams":{
+           "1":{
             "team_id":"1",
             "lead_id":"1"
             "name":"Management",    
-          }
-        },
-        "events": {
-          "1":{
-            "event_id":"1",
-            "title":"Birthday Party",
-            "date":"03/15/2019",
-            "start_time":"11:30",
-            "end_time":"13:00",
-            "notes":"lorem ipsum",
-            "user_id":"1",
-            "project_id":"1"
-          }
-        },
-        "messages": {
-          "1": {
-            "message_id":"1",
-            "title":"I have an idea",
-            "notes":"lorem ipsum",
-            "author_id":"1",
-            "project_id":"1",
-          }
-        },
-        "comments": {
-          "1": {
-            "comments_id":"1",
-            "notes":"dolor sit amet",
+           }
+         },
+         "events": {
+           "1":{
+              "event_id":"1",
+              "title":"Birthday Party",
+              "date":"03/15/2019",
+              "start_time":"11:30",
+              "end_time":"13:00",
+              "notes":"lorem ipsum",
+              "user_id":"1",
+              "project_id":"1"
+            }
+          },
+         "messages": {
+           "1": {
+              "message_id":"1",
+              "title":"I have an idea",
+              "notes":"lorem ipsum",
+              "author_id":"1",
+              "project_id":"1",
+           }
+         },
+         "comments": {
+           "1": {
+              "comments_id":"1",
+              "notes":"dolor sit amet",
             "message_id":"1"
             "author_id":"2"
           }
@@ -93,19 +93,21 @@
         }
         "todos": {
           "1":{
-            "title":"Pick up cake",
-            "due_date":"03/15/2018",
-            "notes":"loren",
-            "done":"false",
-            "todo_list_id":"1",
-            "user_id: 2"
+             "title":"Pick up cake",
+             "due_date":"03/15/2018",
+             "notes":"loren",
+             "done":"false",
+             "todo_list_id":"1",
+             "user_id: 2"
           }
         }
-    	},
-    "errors": {
-      "login": ["Invalid credentials"],
-      "empty_field": ["Missing a required field"],
     },
-    "session": { "current_user_id":"6"}
+    "errors": {
+      "login":["Invalid credentials"],
+      "empty_field":["Missing a required field"],
+    },
+    "session": {
+       "current_user_id":"6"
+    }
   }
 ```
