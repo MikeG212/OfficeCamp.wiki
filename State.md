@@ -1,6 +1,6 @@
 ```js
 {
-	entities: {
+   entities: {
 		users: {},
 		orgs: {},
                 projects: {},
