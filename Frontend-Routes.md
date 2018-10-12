@@ -4,7 +4,8 @@
     * `Main`
     * `Footer`
 
-* `Main`
+# Main
+## Auth
    * `/`
       * `Splash`
    * `/login`
@@ -15,22 +16,24 @@
       * `ProfileComponent`
          * `TeamsComponent`
          * `ProjectsComponent`
-
-   * `/teams/:teamId
+## Teams
+   * `/teams/:teamId`
       * `TeamMemberIndex`
          * `TeamMemberIndexItem`
       * `MessageBoardComponent`
       * `ListsComponent`
       * `EventsComponent`
 
-    * `/projects/:projectId
+## Projects
+    * `/projects/:projectId`
       * `ProjectMemberIndex`
          * `ProjectMemberIndexItem`
       * `MessageBoardComponent`
       * `ListsComponent`
       * `EventsComponent`
 
-    * `/events/:eventId
+## Events
+    * `projects/:projectId/events/:eventId`
       * `EventsIndex`
          * `EventsIndexItem`
             * `InviteeIndex`
@@ -41,7 +44,8 @@
     * `/events/:eventId`
       * `EventShow`
 
-    * `/lists/:userId
+## Lists
+    * `/lists/:userId`
       * `ListIndex`
          * `ListIndexItem`
             * `TasksIndexItem`
@@ -51,7 +55,7 @@
       * `ListForm`
     * `/list/:listId/edit`
       * `ListForm`
-
+## Messages
     * `/messages/new`
       * `MessageForm`
     * `/messages/:messageId`
@@ -60,7 +64,7 @@
       * `MessageForm`
     * `/messages`
       * `MessageIndex`
-  
+## Comments  
     * `/comments/new`
       * `CommentForm`
     * `/comments/:commentId`
@@ -69,7 +73,7 @@
       * `CommentForm`
     * `/comments`
       * `CommentIndex`
-
+## Tasks
     * `/tasks/new`
       * `CommentForm`
     * `/tasks/:taskId`
