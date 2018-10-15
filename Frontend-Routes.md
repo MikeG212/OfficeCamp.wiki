@@ -25,7 +25,7 @@
       * `EventsComponent`
 
 ## Projects
-    * `/projects/:projectId`
+   * `/projects/:projectId`
       * `ProjectMemberIndex`
          * `ProjectMemberIndexItem`
       * `MessageBoardComponent`
@@ -33,52 +33,41 @@
       * `EventsComponent`
 
 ## Events
-    * `projects/:projectId/events/:eventId`
-      * `EventsIndex`
-         * `EventsIndexItem`
-            * `InviteeIndex`
-    * `/events/new`
-      * `EventForm`
-    * `/events/:eventId/edit`
-      * `EventForm`
-    * `/events/:eventId`
-      * `EventShow`
-
-## Lists
-    * `/lists/:userId`
-      * `ListIndex`
-         * `ListIndexItem`
-            * `TasksIndexItem`
-    * `/lists/:listId`
-      * `ListShow`
-    * `/lists/new`
-      * `ListForm`
-    * `/list/:listId/edit`
-      * `ListForm`
+   * `/projects/:projectId/events/:eventId`
+      * `EventIndex`
+         * `EventIndexItem`
+           * `InviteeIndex`
+   * `/events/new`
+     * `EventForm`
+   * `/events/:eventId`
+     * `EventShow`
+         
 ## Messages
-    * `/messages/new`
-      * `MessageForm`
-    * `/messages/:messageId`
-      * `MessageShow`
-    * `/messages/:messageId/edit`
-      * `MessageForm`
-    * `/messages`
-      * `MessageIndex`
-## Comments  
-    * `/comments/new`
-      * `CommentForm`
-    * `/comments/:commentId`
-      * `CommentShow`
-    * `/comments/:commentId/edit`
-      * `CommentForm`
-    * `/comments`
-      * `CommentIndex`
+   * `/messages/:messageId`
+     * `MessageShow`
+   * `/messages/new`
+     * `MessageForm`
+   * `/messages/:messageId/edit`
+     * `MessageForm`
+   * `/messages`
+     * `MessageIndex`
+
+## Comments
+  * `/comments/:commentId`
+    * `CommentShow`
+  * `/comments/new`
+    * `CommentForm`
+  * `/comments/:commentId/edit`
+    * `CommentForm`
+  * `/comments`
+    * `CommentIndex`
+
 ## Tasks
-    * `/tasks/new`
-      * `CommentForm`
-    * `/tasks/:taskId`
-      * `tasksShow`
-    * `/tasks/:taskId/edit`
-      * `TaskForm`
-    * `/tasks`
-      * `TasksIndex`
+  * `/tasks/:taskId`
+    * `TaskShow`
+  * `/tasks/new`
+    * `TaskForm`
+  * `/tasks/:taskId/edit`
+    * `TaskForm`
+  * `/tasks`
+    * `TaskIndex`
