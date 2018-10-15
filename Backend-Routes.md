@@ -6,30 +6,30 @@
 * `GET /api/users/:id` - returns current user's homepage
 * `POST /api/users` - signs up a new user
 
-## `Session`
+## `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-## `Teams`
+## `teams`
 * `GET /api/teams` - shows all the teams
 * `GET /api/teams/:id` - shows all the members of a specific team
 
-## `Lists`
+## `lists`
 * `GET /api/lists` - shows all of a user's lists and associated tasks
 * `GET /api/lists/:id` - shows specific list and associated tasks
 
-## `Tasks`
+## `tasks`
 * `POST /api/lists/:listId/tasks` - create a new task
 
 * `GET /api/tasks/:id` - shows a specific task
 * `PATCH /api/tasks/:id` - update a task
 * `DELETE /api/tasks/:id` -deletes a task
 
-## `Projects`
+## `projects`
 * `GET /api/projects/` - shows all of a user's projects
 * `GET /api/projects/:id` - shows one of a user's projects
 
-## `Events`
+## `events`
 * `POST /api/events` - create a new event
 * `GET /api/events` - shows all events
 * `GET /api/events/:id` - shows a specific event
@@ -43,7 +43,7 @@
 * `PATCH /api/messages/:id` - update a message
 * `DELETE /api/messages/:id` -deletes a message and all associated comments
 
-## `Comments`
+## `comments`
 * `POST /api/message/:message_id/comments` - create a new comment
 * `GET /api/comments` - shows all events
 * `GET /api/comments/:id` - shows a specific event
