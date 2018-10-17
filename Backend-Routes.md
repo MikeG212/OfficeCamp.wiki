@@ -2,7 +2,7 @@
 * `GET /` `StaticPagesController#root`
 
 # API Endpoints
-## `Users`
+## `users`
 * `GET /api/users/:id` - returns current user's homepage
 * `POST /api/users` - signs up a new user
 
@@ -36,7 +36,7 @@
 * `PATCH /api/events/:id` - update a task
 * `DELETE /api/events/:id` -deletes a task
 
-## `Messages`
+## `messages`
 * `POST /api/messages` - create a new message
 * `GET /api/messages` - shows all messages
 * `GET /api/messages/:id` - shows a specific message
