@@ -12,16 +12,21 @@ column name     | data type | details
 * index on `session_token, unique: true`
 ---
 
-## `projects`
+## `transactions`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`name`      | string    | not null, unique
-`description`      | string    | not null
-`lead_id`      | integer    | foreign key, not null, indexed
+`user_id`      | integer    | not null
+`symbol`      | string    | not null
+`shares`      | integer    | not null
+`time`      | datetime    | not null
+`created_at`      | datetime    | not null
+`updated_at`      | datetime    | not null
 
-* index on `lead_id`
-* `lead_id` references `users`
+* `user_id` references `users`
+* index on :user_id
+
+* index on :time
 
 ---
 
